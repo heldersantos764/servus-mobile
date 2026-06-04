@@ -27,6 +27,7 @@ const styles = StyleSheet.create({
   },
   variation: {
     flexDirection: "row",
+    gap: spacing.large,
   },
 });
 

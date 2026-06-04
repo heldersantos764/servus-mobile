@@ -12,11 +12,11 @@ export default function CardInfo(): JSX.Element {
       <View style={styles.variation}>
         <View style={styles.col}>
           <MoveUp size={20} color={colors.background} />
-          <Text style={styles.text}>Receitas: R$ 5.000,00</Text>
+          <Text style={styles.text}>R$ 5.000,00</Text>
         </View>
         <View style={styles.col}>
           <MoveDown size={20} color={colors.background} />
-          <Text style={styles.text}>Despesas: R$ 5.000,00</Text>
+          <Text style={styles.text}>R$ 5.000,00</Text>
         </View>
       </View>
     </View>

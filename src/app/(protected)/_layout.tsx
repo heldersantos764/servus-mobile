@@ -1,4 +1,4 @@
-import { Redirect, Slot } from "expo-router";
+import { Redirect, Stack } from "expo-router";
 
 export default function ProtectedLayout() {
   const isAuthenticated = true; // Simulação de autenticação
@@ -8,6 +8,18 @@ export default function ProtectedLayout() {
     return <Redirect href="/login" />;
   }
 
-  // Se estiver autenticado, permite que as rotas protegidas sejam renderizadas
-  return <Slot />;
+  return (
+    <Stack
+      screenOptions={{
+        headerShown: false,
+        animation: "slide_from_right",
+      }}
+    >
+      {/* O grupo de Tabs é tratado como UMA ÚNICA TELA dentro desse Stack */}
+      <Stack.Screen name="(tabs)" />
+
+      {/* O grupo da Stack de Despesas é tratado como OUTRA TELA dentro desse Stack */}
+      <Stack.Screen name="(stack)" />
+    </Stack>
+  );
 }

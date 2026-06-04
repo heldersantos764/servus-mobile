@@ -1,5 +1,8 @@
 const fontFamily = {
-  primary: "'Inter', sans-serif",
+  primary: "Inter_400Regular",
+  primaryMedium: "Inter_500Medium",
+  primarySemibold: "Inter_600SemiBold",
+  primaryBold: "Inter_700Bold",
   mono: "'JetBrains Mono', 'Fira Code', monospace",
 } as const;
 
